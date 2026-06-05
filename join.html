@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Folio Society - Join the Club</title>
+</head>
+<body>
+  <nav>
+    <h1>The Folio Society</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html">Browse Books</a></li>
+      <li><a href="join.html">Join the Club</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h2>Join the Club</h2>
+    <p>Become a member of our reading community in Nairobi and enjoy borrowing privileges, events, and book discussions.</p>
+  </header>
+
+  <main>
+    <section>
+      <h3>Why Join?</h3>
+      <ul>
+        <li>Borrow up to 4 books at a time</li>
+        <li>Reserve titles online</li>
+        <li>Access members-only discussions and events</li>
+        <li>Receive monthly reading recommendations</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Membership Options</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Best For</th>
+            <th>Borrow Limit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Standard</td>
+            <td>Casual readers</td>
+            <td>2 books</td>
+          </tr>
+          <tr>
+            <td>Club</td>
+            <td>Regular readers</td>
+            <td>4 books</td>
+          </tr>
+          <tr>
+            <td>Family</td>
+            <td>Households</td>
+            <td>6 books</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h3>Registration Form</h3>
+      <form action="#" method="post">
+        <p>
+          <label for="full-name">Full Name</label><br />
+          <input id="full-name" name="fullName" type="text" required />
+        </p>
+
+        <p>
+          <label for="email">Email Address</label><br />
+          <input id="email" name="email" type="email" required />
+        </p>
+
+        <p>
+          <label for="phone">Phone Number</label><br />
+          <input id="phone" name="phone" type="tel" />
+        </p>
+
+        <p>
+          <label for="plan">Select Membership Plan</label><br />
+          <select id="plan" name="plan" required>
+            <option value="">Choose a plan</option>
+            <option value="standard">Standard</option>
+            <option value="club">Club</option>
+            <option value="family">Family</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="notes">Reading Interests</label><br />
+          <textarea id="notes" name="notes" rows="4" cols="40" placeholder="Tell us what you like to read"></textarea>
+        </p>
+
+        <p>
+          <input id="terms" name="terms" type="checkbox" required />
+          <label for="terms">I agree to the library membership terms.</label>
+        </p>
+
+        <p>
+          <button type="submit">Submit Registration</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright 2026 The Folio Society - Nairobi</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Folio Society — Browse Books</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">The Folio Society</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html" class="active">Browse Books</a></li>
+      <li><a href="join.html">Join the Club</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <p class="page-header-tag">Our Collection</p>
+    <h1>Browse<br><em>the Library</em></h1>
+    <p>Over 1,400 titles spanning African literature, world fiction, poetry, philosophy, biography, science and more.</p>
+  </header>
+
+  <!-- INFO BAR -->
+  <div class="info-bar">
+    <div class="info-item"><strong>Library Hours</strong>Mon – Fri: 8am – 7pm · Sat: 9am – 5pm</div>
+    <div class="info-item"><strong>Borrowing Period</strong>2 weeks per book · 1 renewal allowed</div>
+    <div class="info-item"><strong>Members</strong>Borrow up to 4 books at once</div>
+    <div class="info-item"><strong>Walk-ins</strong>Welcome · Read in-library anytime</div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar">
+    <span class="filter-label">Filter:</span>
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">African Fiction</button>
+    <button class="filter-btn">World Fiction</button>
+    <button class="filter-btn">Poetry</button>
+    <button class="filter-btn">Biography</button>
+    <button class="filter-btn">Philosophy</button>
+    <button class="filter-btn">Science</button>
+    <button class="filter-btn">Drama</button>
+    <button class="filter-btn">History</button>
+    <button class="filter-btn">Available Now</button>
+  </div>
+
+  <!-- SEARCH -->
+  <div class="search-bar">
+    <input class="search-input" type="search" placeholder="Search by title, author, or genre…" />
+    <button class="search-btn">Search</button>
+    <span class="results-count">Showing 1,412 titles</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="books-section">
+    <div class="books-layout">
+      <main>
+
+        <!-- EDITOR'S PICKS -->
+        <div class="genre-heading">Editor's Picks <span>Curated Highlights</span></div>
+        <div class="picks-grid">
+          <div class="pick-card">
+            <p class="pick-genre">African Fiction</p>
+            <h3 class="pick-title">A Grain of Wheat</h3>
+            <p class="pick-author">Ngũgĩ wa Thiong'o, 1967</p>
+            <p class="pick-desc">Kenya's Mau Mau uprising forms the backdrop of this intricate tale of guilt, heroism, and betrayal.</p>
+            <div class="pick-rating">★★★★★</div>
+            <div class="pick-foot">
+              <span class="badge badge-available">Available</span>
+              <a href="join.html" class="reserve-link">Reserve</a>
+            </div>
+          </div>
+          <div class="pick-card">
+            <p class="pick-genre">World Fiction</p>
+            <h3 class="pick-title">One Hundred Years of Solitude</h3>
+            <p class="pick-author">Gabriel García Márquez, 1967</p>
+            <p class="pick-desc">The seminal work of magical realism following seven generations of the Buendía family.</p>
+            <div class="pick-rating">★★★★★</div>
+            <div class="pick-foot">
+              <span class="badge badge-borrowed">Borrowed</span>
+              <a href="join.html" class="reserve-link">Waitlist</a>
+            </div>
+          </div>
+          <div class="pick-card">
+            <p class="pick-genre">Biography</p>
+            <h3 class="pick-title">Long Walk to Freedom</h3>
+            <p class="pick-author">Nelson Mandela, 1994</p>
+            <p class="pick-desc">The definitive autobiography of one of the 20th century's greatest leaders.</p>
+            <div class="pick-rating">★★★★★</div>
+            <div class="pick-foot">
+              <span class="badge badge-available">Available</span>
+              <a href="join.html" class="reserve-link">Reserve</a>
+            </div>
+          </div>
+          <div class="pick-card">
+            <p class="pick-genre">Poetry</p>
+            <h3 class="pick-title">I Know Why the Caged Bird Sings</h3>
+            <p class="pick-author">Maya Angelou, 1969</p>
+            <p class="pick-desc">A beautifully written coming-of-age memoir that confronts racism and trauma with resilience.</p>
+            <div class="pick-rating">★★★★☆</div>
+            <div class="pick-foot">
+              <span class="badge badge-reserved">Reserved</span>
+              <a href="join.html" class="reserve-link">Waitlist</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFRICAN FICTION TABLE -->
+        <div class="genre-heading">African Fiction <span>214 titles</span></div>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Year</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-year">01</td>
+              <td class="td-title">Things Fall Apart</td>
+              <td class="td-author">Chinua Achebe</td>
+              <td class="td-year">1958</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">02</td>
+              <td class="td-title">Americanah</td>
+              <td class="td-author">Chimamanda Ngozi Adichie</td>
+              <td class="td-year">2013</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">03</td>
+              <td class="td-title">Weep Not, Child</td>
+              <td class="td-author">Ngũgĩ wa Thiong'o</td>
+              <td class="td-year">1964</td>
+              <td><span class="badge badge-borrowed">Borrowed</span></td>
+              <td><a href="join.html" class="reserve-link">Waitlist</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">04</td>
+              <td class="td-title">Purple Hibiscus</td>
+              <td class="td-author">Chimamanda Ngozi Adichie</td>
+              <td class="td-year">2003</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">05</td>
+              <td class="td-title">So Long a Letter</td>
+              <td class="td-author">Mariama Bâ</td>
+              <td class="td-year">1979</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">06</td>
+              <td class="td-title">The River and the Source</td>
+              <td class="td-author">Margaret Ogola</td>
+              <td class="td-year">1994</td>
+              <td><span class="badge badge-reserved">Reserved</span></td>
+              <td><a href="join.html" class="reserve-link">Waitlist</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">07</td>
+              <td class="td-title">Half of a Yellow Sun</td>
+              <td class="td-author">Chimamanda Ngozi Adichie</td>
+              <td class="td-year">2006</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">08</td>
+              <td class="td-title">The Beautiful Ones Are Not Yet Born</td>
+              <td class="td-author">Ayi Kwei Armah</td>
+              <td class="td-year">1968</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- WORLD FICTION TABLE -->
+        <div class="genre-heading">World Fiction <span>189 titles</span></div>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>Title</th><th>Author</th><th>Year</th><th>Status</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-year">01</td>
+              <td class="td-title">Crime and Punishment</td>
+              <td class="td-author">Fyodor Dostoevsky</td>
+              <td class="td-year">1866</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">02</td>
+              <td class="td-title">One Hundred Years of Solitude</td>
+              <td class="td-author">Gabriel García Márquez</td>
+              <td class="td-year">1967</td>
+              <td><span class="badge badge-borrowed">Borrowed</span></td>
+              <td><a href="join.html" class="reserve-link">Waitlist</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">03</td>
+              <td class="td-title">To Kill a Mockingbird</td>
+              <td class="td-author">Harper Lee</td>
+              <td class="td-year">1960</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">04</td>
+              <td class="td-title">The Alchemist</td>
+              <td class="td-author">Paulo Coelho</td>
+              <td class="td-year">1988</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">05</td>
+              <td class="td-title">1984</td>
+              <td class="td-author">George Orwell</td>
+              <td class="td-year">1949</td>
+              <td><span class="badge badge-reserved">Reserved</span></td>
+              <td><a href="join.html" class="reserve-link">Waitlist</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- DRAMA TABLE -->
+        <div class="genre-heading">Drama &amp; Theatre <span>87 titles</span></div>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>Title</th><th>Author</th><th>Year</th><th>Status</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-year">01</td>
+              <td class="td-title">Death and the King's Horseman</td>
+              <td class="td-author">Wole Soyinka</td>
+              <td class="td-year">1975</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">02</td>
+              <td class="td-title">A Raisin in the Sun</td>
+              <td class="td-author">Lorraine Hansberry</td>
+              <td class="td-year">1959</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">03</td>
+              <td class="td-title">Hamlet</td>
+              <td class="td-author">William Shakespeare</td>
+              <td class="td-year">1603</td>
+              <td><span class="badge badge-available">Available</span></td>
+              <td><a href="join.html" class="reserve-link">Borrow</a></td>
+            </tr>
+            <tr>
+              <td class="td-year">04</td>
+              <td class="td-title">The Lion and the Jewel</td>
+              <td class="td-author">Wole Soyinka</td>
+              <td class="td-year">1963</td>
+              <td><span class="badge badge-borrowed">Borrowed</span></td>
+              <td><a href="join.html" class="reserve-link">Waitlist</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+      </main>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-block">
+          <h3>Browse by Genre</h3>
+          <ul>
+            <li><a href="#">African Fiction</a> <span>214</span></li>
+            <li><a href="#">World Fiction</a> <span>189</span></li>
+            <li><a href="#">Biography</a> <span>156</span></li>
+            <li><a href="#">History</a> <span>143</span></li>
+            <li><a href="#">Philosophy</a> <span>112</span></li>
+            <li><a href="#">Poetry</a> <span>98</span></li>
+            <li><a href="#">Science</a> <span>87</span></li>
+            <li><a href="#">Drama</a> <span>87</span></li>
+            <li><a href="#">Children's</a> <span>76</span></li>
+            <li><a href="#">Self-Help</a> <span>63</span></li>
+            <li><a href="#">Other</a> <span>187</span></li>
+          </ul>
+        </div>
+        <div class="sidebar-block">
+          <h3>Recent Additions</h3>
+          <ul>
+            <li><a href="#">Homegoing</a></li>
+            <li><a href="#">The Moor's Account</a></li>
+            <li><a href="#">Women &amp; Power</a></li>
+            <li><a href="#">Sapiens</a></li>
+            <li><a href="#">The Kite Runner</a></li>
+          </ul>
+        </div>
+        <div class="notice-box">
+          <h4>Borrow from Home</h4>
+          <p>Members can reserve books online and collect them in-library, or request a doorstep delivery within Nairobi.</p>
+          <a href="join.html">Become a Member →</a>
+        </div>
+        <div class="sidebar-block">
+          <h3>Did You Know?</h3>
+          <p>We accept book donations! Bring your gently used books to the library and they'll find a new reader.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html">Browse</a></li>
+      <li><a href="join.html">Join</a></li>
+    </ul>
+    <p class="footer-copy">© 2024 The Folio Society · Nairobi</p>
+  </footer>
+
+</body>
+</html>
